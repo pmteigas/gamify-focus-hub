@@ -1,0 +1,5 @@
+{
+  "name": "Productivity Hub",
+  "description": "A simple and motivating application designed for programmers with ADHD, helping to initiate and maintain tasks through a Pomodoro timer, task management with priorities, a habit tracker with streaks, and daily motivational content.",
+  "requestFramePermissions": []
+}
